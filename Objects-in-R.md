@@ -21,6 +21,12 @@ Objects in R can have a following attributes:
 you can define a vector with a **c** function:
 
     v <- c("a", "b", "c")
+    
+    #in order to retrieve first element, we reference to it like that
+    > v[1]
+    [1] "some text"
+   
+   
 
 #### List
 

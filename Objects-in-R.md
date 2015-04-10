@@ -58,11 +58,27 @@ we can also provide names for rows and columns of a given matrix:
 
     dimnames(m) <- list(c("a", "b"), c("c", "d", "e", "f", "g"))
     
-    # output
+    # will bring an output
 
       c d e f  g
     a 1 3 5 7  9
     b 2 4 6 8 10
+
+we can also use quite intuitive subsetting here, in oder to retrieve a specific value
+
+    # get first row as a vector
+    > m[1,]
+    [1] 1 3 5 7 9
+
+    # get a second element of the first row
+    > m[1,2]
+    [1] 3 
+
+    # to get it as a matrix back we set drop attribute to FALSE
+    > m[,2, drop = FALSE]
+         [,1]
+    [1,]    3
+    [2,]    4
 
 #### Factor
 

@@ -35,6 +35,8 @@ and get a following output
 we can also provide names for rows and columns of a given matrix:
 
     dimnames(m) <- list(c("a", "b"), c("c", "d", "e", "f", "g"))
+    
+    # output
 
       c d e f  g
     a 1 3 5 7  9

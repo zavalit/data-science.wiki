@@ -16,9 +16,25 @@ Objects in R can have a following attributes:
 - length
 - user-defined metadata
 
+#### Vector
+
 you can define a vector with a **c** function:
 
     v <- c("a", "b", "c")
+
+#### List
+
+object class *list*, as already mentioned, is able to apply semistructured data
+
+    s <- list(foo = list(1,2,"some text"), bar = c(1.2, 2.3), baz = "just text")
+    
+    # and we can get each of elements 
+    > s[[c(1,3)]]
+    [1] "some text"
+    #or like
+    > s[[1]][[3]]
+    [1] "some text"
+   
 
 #### Matrix
 

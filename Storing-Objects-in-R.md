@@ -1,6 +1,8 @@
-Besides of standard text formats as csv and txt, R provides it's own text formats that are introduced by following functions:
+R make it possible to store your objects in a separate file and afterwords read out of them.
+
+R provides following functions to introduce that behaviour:
 - dput/dget
-- ddump
+- ddump/source
 
 They enable to store the R specific metadata along with a data itsef, what let us to be much more flexible to manipulate the data set.
 

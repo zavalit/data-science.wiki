@@ -32,6 +32,14 @@ and get a following output
     [1,]    1    3    5    7    9
     [2,]    2    4    6    8   10
 
+we can also provide names for rows and columns of a given matrix:
+
+   dimnames(m) <- list(c("a", "b"), c("c", "d", "e", "f", "g"))
+
+      c d e f  g
+    a 1 3 5 7  9
+    b 2 4 6 8 10
+
 #### Factor
 
 Factor in R is an construct that helps to extract smth. equal to *enum* in other languages.

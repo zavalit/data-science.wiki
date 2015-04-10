@@ -34,7 +34,7 @@ and get a following output
 
 #### Factor
 
-Factor in R is an equal to *enum* in other languages.
+Factor in R is an construct that helps to extract smth. equal to *enum* in other languages.
 if we give it a vector as an argument:
 
     f <- factor(c("a", "a", "b", "a", "a"))
@@ -43,3 +43,17 @@ then we get it vectors arguments labeled as *Levels*:
 
     [1] a a b a a
     Levels: a b 
+
+#### Frames
+
+Unlike matrices, data frames can store different object classes in each column.
+Primarily we use **data.frame** function to define a data frame object.
+
+    f <- data.frame(foo = 1:3, bar = c(TRUE, FALSE, TRUE))
+
+and an output:
+
+      foo   bar
+    1   1  TRUE
+    2   2 FALSE
+    3   3  TRUE 

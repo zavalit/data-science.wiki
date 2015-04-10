@@ -24,7 +24,7 @@ you can define a vector with a **c** function:
     
     #in order to retrieve first element, we reference to it like that
     > v[1]
-    [1] "some text"
+    [1] "a"
    
    
 

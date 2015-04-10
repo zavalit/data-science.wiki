@@ -18,7 +18,7 @@ They enable to store the R specific metadata along with a data itsef, what let u
       1 1 some text    
 
 
-#### dump'ed data sets
+#### dump'ed Data sets
 Unlike dput, with dump you can store multiple objects at once.
 
     # we create our data objects

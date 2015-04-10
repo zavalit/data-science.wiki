@@ -15,3 +15,31 @@ Objects in R can have a following attributes:
 - class
 - length
 - user-defined metadata
+
+you can define a vector with a **c** function:
+
+    v <- c("a", "b", "c")
+
+#### Matrix
+
+to define matrix we you function **matrix**:
+
+    m <- matrix(1:10, nrow=2, ncol=5)
+
+and get a following output
+
+         [,1] [,2] [,3] [,4] [,5]
+    [1,]    1    3    5    7    9
+    [2,]    2    4    6    8   10
+
+#### Factor
+
+Factor in R is an equal to *enum* in other languages.
+if we give it a vector as an argument:
+
+    f <- factor(c("a", "a", "b", "a", "a"))
+
+then we get it vectors arguments labeled as *Levels*:
+
+    [1] a a b a a
+    Levels: a b 

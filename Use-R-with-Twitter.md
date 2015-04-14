@@ -7,8 +7,8 @@ at first install the package from CRAN(you can also install it from [github](htt
 
 ### Authenticate yourself
 
-1. if you like me, you try to run it localy and also don't have any app of you on twitter, you should go to [create new tweeter app](https://apps.twitter.com/app/new)
-where you schould also define a *Callback URL* as http://127.0.0.1:1410/
+1. if you are like me, and just try to run it localy and don't have any app of on twitter, you should go and [create new tweeter app](https://apps.twitter.com/app/new)
+where you should also define a *Callback URL* as http://127.0.0.1:1410/
 
 2. then run:
     

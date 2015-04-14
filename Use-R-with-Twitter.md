@@ -19,7 +19,7 @@ where you schould also define a *Callback URL* as http://127.0.0.1:1410/
     1: Yes
     2: No
 
-choose 1. you can don't have an *httpuv* package, than your auth process will fail, install it and run *setup_twitter_oauth* again. if all goes write you should see a browser dialog with a button to sign in. do it and you should be authenticated. 
+choose 1. you may don't have an *httpuv* package, than your auth process will fail, install it and run *setup_twitter_oauth* again. if all goes write you should see a browser dialog with a button to sign in. do it and you should be authenticated. 
 
 
 

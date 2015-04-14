@@ -22,6 +22,13 @@ where you schould also define a *Callback URL* as http://127.0.0.1:1410/
 choose 1. you may don't have an *httpuv* package, than your auth process will fail, install it and run *setup_twitter_oauth* again. if all goes write you should see a browser dialog with a button to sign in. do it and you should be authenticated. 
 
 
+### Usage
+
+let us look for existing R tweets
+
+    > r.tweets = searchTwitter('#r', n=100)
+    > length(r.tweets)
+    > [1] 100
 
   
 

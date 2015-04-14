@@ -12,7 +12,8 @@ where you schould also define a *Callback URL* as http://127.0.0.1:1410/
 
 2. then run 
 
-    setup_twitter_oauth("your api key", "your secret key")
+    > setup_twitter_oauth("your api key", "your secret key")
+
     [1] "Using browser based authentication"
     Use a local file to cache OAuth access credentials between R sessions?
     1: Yes

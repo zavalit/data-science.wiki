@@ -10,8 +10,8 @@ at first install the package from CRAN(you can also install it from [github](htt
 1. if you like me, you try to run it localy and also don't have any app of you on twitter, you should go to [create new tweeter app](https://apps.twitter.com/app/new)
 where you schould also define a *Callback URL* as http://127.0.0.1:1410/
 
-2. then run 
-
+2. then run:
+    
     > setup_twitter_oauth("your api key", "your secret key")
 
     [1] "Using browser based authentication"

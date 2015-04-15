@@ -36,5 +36,8 @@ On the way to classify our corpus, we should be aware of the very common error  
 The analyst must first split off the subset of evaluation data and then calculate for a given subset training features(frequencies, word list, principle components, etc). When during training the modelling process hits on the extremes and oddities of the evaluation data it affect the creation and selection of features.
 
 
+##### Combining Evidence
+One the largest challenges of text classification is to define how much weight a feature is allowed to have in order to define a final classification decision. Most of the time, text contains many semantically equal words and it is not always clear should such words count equally or additively or somehow nonlinear toward the decision.  
+
 
 

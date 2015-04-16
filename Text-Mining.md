@@ -41,7 +41,7 @@ One the largest challenges of text classification is to define how much weight a
 
 
 #### Predictive Modeling.
-In most cases there are no a priory hypothesis or well-defined expectation about how specific components or aspects of texts should look like in order to address a specific problem. 
+In most cases there are no an *a priory* hypothesis or well-defined expectation about how specific components or aspects of texts should look like in order to address a specific problem. 
 There are a bunch of methods that tries to handle a large number of predictors in order to extract important predictors and relevant information, that solve specific analytical problems:
 * k-nearest Neihbor and support vector machines(SVM)
 * recursive partitioning decision trees

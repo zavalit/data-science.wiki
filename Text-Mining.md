@@ -48,6 +48,6 @@ There are a bunch of methods that tries to handle a large number of predictors i
 * neural networks 
 * ensembels
 
-All that methods has a feature, that an outcome(a predictor) is known ahead of time and knows as **supervised modelling algorithms**. The model that use to be build use that outcome as a pattern.
+All that methods has a feature, that an outcome(a predictor) is known ahead of time and knows as **supervised modeling algorithms**. The model that use to be build use that outcome as a pattern.
 
 

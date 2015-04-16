@@ -40,4 +40,14 @@ The analyst must first split off the subset of evaluation data and then calculat
 One the largest challenges of text classification is to define how much weight a feature is allowed to have in order to define a final classification decision. Most of the time, text contains many semantically equal words and it is not always clear should such words count equally or additively or somehow nonlinear toward the decision.  
 
 
+#### Predictive Modeling.
+In most cases there are no a priory hypothesis or well-defined expectation about how specific components or aspects of texts should look like in order to address a specific problem. 
+There are a bunch of methods that tries to handle a large number of predictors in order to extract important predictors and relevant information, that solve specific analytical problems:
+* k-nearest Neihbor and support vector machines(SVM)
+* recursive partitioning decision trees
+* neural networks 
+* ensembels
+
+All that methods has a feature, that an outcome(a predictor) is known ahead of time and knows as **supervised modelling algorithms**. The model that use to be build use that outcome as a pattern.
+
 
